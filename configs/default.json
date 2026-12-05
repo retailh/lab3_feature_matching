@@ -1,0 +1,53 @@
+{
+  "_comment": "实验3：复杂观测条件下的图像特征匹配 —— 全局参数配置",
+  "seed": 2026,
+  "paths": {
+    "original_dir": "datasets/original",
+    "modified_root": "datasets/modified",
+    "results_dir": "results"
+  },
+  "data": {
+    "conditions": ["亮度", "分辨率", "模糊", "遮挡"],
+    "exts": [".jpg", ".jpeg", ".png", ".bmp"]
+  },
+  "preprocess": {
+    "grayscale": true,
+    "max_side": 1024
+  },
+  "detectors": {
+    "SIFT": {
+      "nfeatures": 2000,
+      "nOctaveLayers": 3,
+      "contrastThreshold": 0.04,
+      "edgeThreshold": 10,
+      "sigma": 1.6
+    },
+    "ORB": {
+      "nfeatures": 2000,
+      "scaleFactor": 1.2,
+      "nlevels": 8,
+      "edgeThreshold": 31,
+      "firstLevel": 0,
+      "WTA_K": 2,
+      "scoreType": 0,
+      "patchSize": 31,
+      "fastThreshold": 20
+    }
+  },
+  "matching": {
+    "ratio": 0.75
+  },
+  "ransac": {
+    "reproj_thresh": 3.0,
+    "max_iters": 5000,
+    "confidence": 0.995,
+    "min_inliers": 10
+  },
+  "runtime": {
+    "repeat": 3
+  },
+  "visualization": {
+    "enabled": true,
+    "max_draw": 60
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "timestamp": "20261205-173034",
+  "python": "3.13.0",
+  "opencv": "5.1.0",
+  "numpy": "2.1.2",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "seed": 2026,
+  "config": "configs\\default.json",
+  "command": "python scripts/run_experiment.py --config configs/default.json",
+  "n_pairs": 72,
+  "methods": [
+    "SIFT",
+    "ORB"
+  ]
+}
